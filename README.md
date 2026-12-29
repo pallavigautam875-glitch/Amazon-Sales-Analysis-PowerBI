@@ -1,6 +1,7 @@
 # Amazon Sales Analysis Dashboard (Power BI)
 
-![Amazon Sales Dashboard](./amazon_dashboard.png.png)
+<img width="839" height="503" alt="amazon_dashbord png" src="https://github.com/user-attachments/assets/07b25b57-34b8-4929-9598-e13e5c1fa94f" />
+
 
 ## Project Overview
 Interactive Power BI dashboard analyzing **1,460+ Amazon products** across multiple categories to uncover pricing, discount, and customer rating trends.
